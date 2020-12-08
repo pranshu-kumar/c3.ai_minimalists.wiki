@@ -1,3 +1,5 @@
+# ML Guided Network Science-Based Vulnerability Model
+***
 ### Table of Contents
 * [Introduction](#introduction)
 * [Problem Description](#problem-description)
@@ -6,9 +8,8 @@
   * [Case Count Prediction](#case-count-predictions)
   * [Vulnerability Calculation](#vulnerability-calculation)
 * [Impact](#impact)
-
 ***
-# ML Guided Network Science-Based Vulnerability Model
+
 ## Introduction
 From the inception of the Novel SARS-CoV2 virus in Wuhan, China,  The SARS-CoV2 has affected 219 countries and territories with around 55 million confirmed cases with 1.3 lakh deaths till 17 November 2020<sup><a href="https://arxiv.org/abs/2011.00267">[1]</a></sup>.  The United States of America (USA) is the one who suffered the most from SARS-CoV2 spread as the USA only has around 20.7% of total cases of SARS-CoV2. Social interaction plays a crucial role in spreading disease and transportation is the infrastructure that enables these interactions. Here we proposed a framework to assess the low-risk interstate transport corridor for roadway and airway transport for the USA using Machine learning-based network science-driven vulnerability analysis.
 ## Problem Description
